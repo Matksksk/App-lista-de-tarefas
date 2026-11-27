@@ -9,10 +9,7 @@ cursor.execute("""CREATE TABLE IF NOT EXISTS tarefas_lista(
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     tarefa text NOT NULL
     )""")
-cursor.execute("""CREATE TABLE IF NOT EXISTS lixeira(
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    nome text NOT NULL
-    )""")
+
 def inserir_lista(nome_lista):
     try:
         cursor.execute("INSERT INTO listas (nome) VALUES (?)", (nome_lista,))
